@@ -11,6 +11,8 @@ of severity is a minor-version note here, never a silent one.
 
 ## 0.1.0 — unreleased
 
+The vendored decoder is exported as `qrsmith/vendor/jsqr.js`, with types.
+
 First cut. Not published; `private: true` until there is a build emitting
 `.js` + `.d.ts` (see README).
 

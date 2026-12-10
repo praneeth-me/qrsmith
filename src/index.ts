@@ -2,8 +2,8 @@
  * Public entry point.
  *
  * Everything a consumer needs comes from here; nothing should reach into
- * src/ internals. The path alias in the site's tsconfig points at this file,
- * so moving the library to npm is a one-line change with no import churn.
+ * src/ internals. Consumers import "qrsmith", which `exports` resolves to
+ * this file.
  */
 export { buildPayload } from "./lint.ts";
 export { alphanumericVariant } from "./payload/url.ts";
