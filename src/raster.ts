@@ -8,7 +8,7 @@ import type { QrPlan } from "./types.ts";
  * Node. jsQR takes a `Uint8ClampedArray` of RGBA and nothing else — no
  * `ImageData`, no DOM — so synthesising the buffer here means the property
  * test that actually proves correctness needs no browser, no Playwright and
- * no headless Chromium. It runs in milliseconds as part of `npm run test:lib`.
+ * no headless Chromium. It runs in milliseconds as part of `npm test`.
  *
  * That is the whole reason a pure-JS decoder was a hard requirement rather
  * than a preference.

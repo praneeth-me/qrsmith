@@ -5,15 +5,11 @@ payloads, works out what they mean physically, and says what will stop them
 scanning. It is not trying to become a general barcode toolkit, and scope
 creep is the main thing that would ruin it.
 
-## Where the code actually lives
+## Pull requests
 
-**This repository is a mirror.** The library is developed inside the
-[praneeth.me website repository](https://github.com/praneeth-me/praneeth.me-website)
-under `qrsmith/`, and published here by a script that force-pushes a subtree
-split. Every publish replaces this repository's history wholesale, so a commit
-made here is destroyed the next time it runs.
-
-Open issues here; send changes to the upstream repository.
+Branch from `main` and open a pull request against it. One concern per PR,
+tests with the change, `npm test` and `npm run typecheck` both clean, and a
+[CHANGELOG.md](CHANGELOG.md) entry for anything user-visible.
 
 ## Getting set up
 

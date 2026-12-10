@@ -55,12 +55,34 @@ the correction budget, and re-typing 160 values out of ISO/IEC 18004 by hand
 would be a transcription risk for no benefit. **No logic is modified.** The
 additions are the last lines of each file so an upstream diff stays trivial.
 
+### `jsqr.js` / `jsqr.d.ts` / `jsqr.LICENSE`
+
+QR **decoder** — used by the round-trip tests, and exported as
+`qrsmith/vendor/jsqr.js` for consumers that want to decode what they drew.
+
+| | |
+|---|---|
+| Upstream | https://github.com/cozmo/jsQR |
+| Version | `1.4.0` |
+| Licence | Apache-2.0 |
+| Dependencies | none |
+| Source | the published `dist/jsQR.js`, which ships unminified |
+
+`jsqr.d.ts` is hand-written and covers only the surface that is called.
+
+**Local changes:** the UMD wrapper's fallback global is `globalThis` instead of
+`this` (which is undefined under ESM), and one `export default` is appended.
+**No decoder logic is modified.**
+
 ## Updating
+
+The steps below are for `uqr`; `jsqr` follows the same pattern with
+`npm pack jsqr@<version>` and `dist/jsQR.js`.
 
 1. `npm pack uqr@<version>` and extract it.
 2. Diff `dist/index.mjs` against `vendor/uqr.mjs`, ignoring the trailing
    addition described above.
 3. Read the diff. That is the point of vendoring.
 4. Copy the new files in, re-apply the export block, update the version here.
-5. `npm run test:lib`. The round-trip and golden-corpus tests are what prove
+5. `npm test`. The round-trip and golden-corpus tests are what prove
    the new version still encodes identically.

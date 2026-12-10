@@ -40,10 +40,9 @@ export type Severity = "error" | "warning" | "info";
  * a report should not have to merge four differently-structured lists to get
  * "everything wrong with this code".
  *
- * Structurally compatible with dmarcbis's `Diagnostic` and with the site's
- * shared renderer at src/scripts/diagnostics/render.ts, which is why the
- * field is `tag` rather than the more natural `field` — one vocabulary
- * across both /bin tools is worth more than per-library naming.
+ * Structurally compatible with dmarcbis's `Diagnostic`, which is why the
+ * field is `tag` rather than the more natural `field` — one renderer can
+ * display both, and that is worth more than per-library naming.
  */
 export interface Diagnostic {
   /**

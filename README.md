@@ -139,12 +139,11 @@ any toolchain expecting JavaScript.** A build emitting `.js` + `.d.ts` has to
 come first. `private: true` stays set until then, so `npm publish` refuses —
 deliberately.
 
-## Source of truth
+## Development
 
-This library is developed inside the
-[praneeth.me website repository](https://github.com/praneeth-me/praneeth.me-website)
-and mirrored out. **Do not commit here** — every publish replaces this
-repository's history wholesale and the commit is destroyed.
+This repository is where the library is developed. Fork or branch, make the
+change with its tests, and open a pull request — see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 

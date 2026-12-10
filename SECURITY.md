@@ -43,6 +43,6 @@ The decoder was checked for the property that matters in a browser tool: no
 
 ## Reporting
 
-Open an issue on the source repository. This is a personal project with no
+Open an issue on this repository. This is a personal project with no
 formal SLA; anything genuinely sensitive is better raised privately first via
 https://praneeth.me/contact.
